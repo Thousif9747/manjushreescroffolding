@@ -1,3 +1,3 @@
 import type {Metadata} from 'next';import {PageHead} from '@/components/Blocks';
-export const metadata:Metadata={title:'Terms and Conditions'};
+export const metadata:Metadata={title:'Terms and Conditions',alternates:{canonical:'/terms-and-conditions'}};
 export default function Page(){return <><PageHead label="LEGAL" title="Terms and Conditions" description="Information about rental enquiries through this website."/><section className="section"><div className="container" style={{maxWidth:800}}><h2>Website information</h2><p>This website describes equipment categories and accepts rental enquiries. Equipment availability, suitability, specifications, pricing, delivery and rental terms must be confirmed directly with Manjushree Scaffolding before any arrangement is made.</p><h2>Enquiries</h2><p>Sending an enquiry does not create a confirmed rental booking. Contact us by phone or WhatsApp to discuss your requirements.</p></div></section></>}

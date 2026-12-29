@@ -1,3 +1,3 @@
 import type {Metadata} from 'next';import {PageHead} from '@/components/Blocks';
-export const metadata:Metadata={title:'Privacy Policy'};
+export const metadata:Metadata={title:'Privacy Policy',alternates:{canonical:'/privacy-policy'}};
 export default function Page(){return <><PageHead label="LEGAL" title="Privacy Policy" description="How enquiry information is handled on this website."/><section className="section"><div className="container" style={{maxWidth:800}}><h2>Enquiry information</h2><p>The contact form creates a WhatsApp message using the details you enter. It does not save your form submission on this website. Your browser opens WhatsApp for you to review and send the message. Calls and WhatsApp conversations are handled through those services.</p><h2>Contact</h2><p>For questions about your enquiry information, contact Manjushree Scaffolding at +91 9663052863.</p></div></section></>}

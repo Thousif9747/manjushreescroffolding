@@ -2,7 +2,7 @@ export const phone = '+919663052863';
 export const displayPhone = '+91 9663052863';
 export const maps = 'https://maps.app.goo.gl/botXv5uNYAJnk2yU9?g_st=aw';
 export const address = 'Near BMTC Bus Depot, Chandapura, Bengaluru, Karnataka, India';
-export const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+export const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://manjushreescaffolding.com';
 export const products = [
   {slug:'ms-scaffolding',name:'MS Scaffolding',short:'Mild steel scaffolding for access needs at construction and maintenance sites.',uses:['Building construction','Exterior maintenance','Industrial work areas'],features:['Mild steel system','Discuss required configuration','Rental quantities on enquiry']},
   {slug:'movable-scaffolding',name:'Movable Scaffolding',short:'Mobile access equipment for work that needs repositioning across a site.',uses:['Painting work','Warehouse maintenance','Commercial interiors'],features:['Mobile access option','Suitable for changing work zones','Configuration on enquiry']},

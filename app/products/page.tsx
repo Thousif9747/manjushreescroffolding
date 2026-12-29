@@ -1,3 +1,3 @@
 import type {Metadata} from 'next';import {ProductCards,PageHead,CTA} from '@/components/Blocks';
-export const metadata:Metadata={title:'Scaffolding & Ladder Rental Products',description:'Explore MS, movable, cuplock, bridge and aluminium scaffolding plus aluminium ladders for hire in Bengaluru.'};
+export const metadata:Metadata={title:'Scaffolding & Ladder Rental Products',description:'Explore MS, movable, cuplock, bridge and aluminium scaffolding plus aluminium ladders for hire in Bengaluru.',alternates:{canonical:'/products'}};
 export default function Page(){return <><PageHead label="PRODUCTS" title="Scaffolding & Ladder Hire" description="Find the equipment category that fits your project and contact us for availability and rental details."/><section className="section"><div className="container"><ProductCards/></div></section><CTA/></>}
