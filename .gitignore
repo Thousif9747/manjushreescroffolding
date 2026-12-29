@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+dist/
+manjushree-vercel-dist.zip
+*.log
+.env*

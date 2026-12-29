@@ -1,0 +1,3 @@
+'use client';
+import {useEffect} from 'react';
+export function RevealOnScroll(){useEffect(()=>{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;const elements=[...document.querySelectorAll<HTMLElement>('.section .container, .page-head .container, .cta .container')];const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target)}}},{threshold:.08});for(const element of elements){element.classList.add('reveal-ready');observer.observe(element)}return()=>observer.disconnect()},[]);return null}
